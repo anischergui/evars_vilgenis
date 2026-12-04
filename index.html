@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>EVARS – Lycée Parc de Vilgénis</title>
+<style>
+:root{--p:#4b2a7b;--a:#bc4e9c;--bg:#f6f3fb;--t:#221a2f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.55}
+.hero{background:#3b2667 url(images/banniere.svg) center/cover;color:#fff;text-align:center;padding:clamp(48px,10vw,110px) 16px}
+.hero h1{margin:0;font-size:clamp(3rem,12vw,6rem);letter-spacing:.12em;line-height:1;text-shadow:0 4px 18px #0006}
+.hero strong{display:block;font-size:clamp(1.3rem,4.5vw,2.4rem);margin-top:8px;text-shadow:0 2px 10px #0008}
+.hero span{display:inline-block;margin-top:18px;padding:8px 18px;border-radius:30px;background:#0005;font-size:.95rem}
+nav{position:sticky;top:0;flex-shrink:0;z-index:5;background:#fffffff2;box-shadow:0 2px 10px #0001;display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding:10px}
+nav a{white-space:nowrap;font-size:.92rem;text-decoration:none;color:var(--p);font-weight:600;padding:6px 10px;border-radius:20px}
+@media(max-width:700px){nav{position:static}.hero{background-image:linear-gradient(#3b2667b0,#3b2667b0),url(images/banniere.svg)}}
+nav a:hover{background:var(--p);color:#fff}
+main{max-width:1160px;margin:auto;padding:24px 16px}
+.intro{text-align:center;max-width:720px;margin:0 auto 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:26px;align-items:start}
+.card{background:#fff;border-radius:18px;padding:clamp(16px,3vw,26px);box-shadow:0 8px 30px #4b2a7b1a;scroll-margin-top:70px}
+.card header{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.card h2{margin:0;font-size:1.25rem;color:var(--p)}.card header p{margin:2px 0 0;font-size:.92rem;opacity:.75}
+.num{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:linear-gradient(135deg,var(--p),var(--a))}
+.video{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.video iframe,.video button,.video img{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.video button{position:relative;padding:0;cursor:pointer;background:none}
+.play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#e11d48;color:#fff;display:grid;place-items:center;font-size:26px;transition:.2s}
+.video button:hover .play{transform:scale(1.12)}
+.time{position:absolute;right:10px;bottom:10px;background:#000b;color:#fff;padding:3px 10px;border-radius:8px;font-size:.85rem}
+.ext{text-align:right;margin:6px 0 0;font-size:.85rem}a{color:var(--p)}
+li{margin-bottom:8px}ol{padding-left:22px}
+.corr{display:inline-block;margin-top:4px;padding:11px 22px;border-radius:30px;color:#fff;text-decoration:none;font-weight:600;background:linear-gradient(135deg,var(--p),var(--a))}
+.answer{margin-top:16px;padding:4px 18px;background:#ecfdf5;border-left:5px solid #059669;border-radius:10px}
+.help{margin-top:30px;background:#fff7e6;border:2px solid #f59e0b;border-radius:14px;padding:18px;text-align:center}
+footer{text-align:center;padding:24px 16px;font-size:.85rem;opacity:.8}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+</style></head><body>
+<div class="hero"><h1>EVARS</h1><strong>Lycée Parc de Vilgénis</strong><span>Éducation à la vie affective et relationnelle, et à la sexualité</span></div>
+<nav><a href="#e1">Extrait 1</a><a href="#e2">Extrait 2</a><a href="#e3">Extrait 3</a><a href="#e4">Extrait 4</a></nav>
+<main>
+<p class="intro"><b>Thème : le consentement.</b> Regardez chaque extrait, répondez aux questions, puis comparez avec la correction proposée.</p>
+<div class="grid">
+<!-- EXTRAIT 1 : pour changer le découpage, modifier data-start et data-end (en secondes) -->
+<article class="card" id="e1">
+ <header><span class="num">1</span><div><h2>Proposer… et écouter la réponse</h2><p>La métaphore : proposer une relation, c’est comme proposer une tasse de thé.</p></div></header>
+ <div class="video" data-start="0" data-end="45">
+  <button type="button" aria-label="Lire l’extrait 1"><img src="images/extrait1.svg" alt=""><span class="play">▶</span><span class="time"></span></button>
+ </div>
+ <p class="ext"><a class="yt" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a></p>
+ <h3>Questions</h3><ol><li>Par quoi la vidéo remplace-t-elle la relation sexuelle, et pourquoi ce choix ?</li><li>Que faire si la personne répond clairement « oui » ?</li><li>Que signifie une hésitation (« je ne sais pas trop ») ?</li><li>Comment réagir à un « non » ?</li></ol>
+ <a href="#c1" class="corr" role="button" aria-expanded="false" aria-controls="c1">Correction proposée</a>
+ <div class="answer" id="c1" hidden><h3>Éléments de correction</h3><ol><li>Elle la remplace par une tasse de thé. Cette situation du quotidien, sans gêne, rend la règle évidente : on ne force personne.</li><li>On peut préparer le thé : la personne en a envie à ce moment-là. Il reste possible qu’elle change d’avis ensuite.</li><li>Une hésitation n’est pas un oui. On n’insiste pas et on accepte que la personne ne « boive » finalement pas.</li><li>On s’arrête. Pas d’insistance, de pression, de chantage ni de reproche : le refus doit être respecté.</li></ol></div>
+</article>
+<!-- EXTRAIT 2 : pour changer le découpage, modifier data-start et data-end (en secondes) -->
+<article class="card" id="e2">
+ <header><span class="num">2</span><div><h2>Changer d’avis, c’est un droit</h2><p>Accepter au départ n’engage pas pour la suite.</p></div></header>
+ <div class="video" data-start="45" data-end="80">
+  <button type="button" aria-label="Lire l’extrait 2"><img src="images/extrait2.svg" alt=""><span class="play">▶</span><span class="time"></span></button>
+ </div>
+ <p class="ext"><a class="yt" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a></p>
+ <h3>Questions</h3><ol><li>Une personne a dit oui, puis n’a plus envie quand le thé est prêt. Doit-elle le boire ?</li><li>L’autre personne peut-elle être déçue ? Qu’a-t-elle le droit de faire ?</li><li>Quel mot désigne le fait de pouvoir retirer son accord à tout moment ?</li><li>Donnez deux façons, verbales ou non, de percevoir qu’une personne n’est plus d’accord.</li></ol>
+ <a href="#c2" class="corr" role="button" aria-expanded="false" aria-controls="c2">Correction proposée</a>
+ <div class="answer" id="c2" hidden><h3>Éléments de correction</h3><ol><li>Non. Elle n’y est jamais obligée, même si elle a accepté auparavant et même si l’autre a fait des efforts.</li><li>La déception est possible, mais elle ne donne aucun droit : on ne force pas, on ne culpabilise pas.</li><li>Le consentement est « révocable » : il peut être retiré à tout moment.</li><li>Par exemple : elle dit « stop » ou « attends » ; elle se fige, repousse, s’éloigne ou garde le silence. En cas de doute, on s’arrête et on demande.</li></ol></div>
+</article>
+<!-- EXTRAIT 3 : pour changer le découpage, modifier data-start et data-end (en secondes) -->
+<article class="card" id="e3">
+ <header><span class="num">3</span><div><h2>Inconscience et incapacité à consentir</h2><p>Peut-on être d’accord quand on dort ou qu’on a perdu connaissance ?</p></div></header>
+ <div class="video" data-start="80" data-end="125">
+  <button type="button" aria-label="Lire l’extrait 3"><img src="images/extrait3.svg" alt=""><span class="play">▶</span><span class="time"></span></button>
+ </div>
+ <p class="ext"><a class="yt" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a></p>
+ <h3>Questions</h3><ol><li>Une personne inconsciente peut-elle vouloir du thé ?</li><li>Elle avait dit oui, puis elle a perdu connaissance. Que faut-il faire ?</li><li>Citez d’autres situations réelles où le consentement ne peut pas être donné librement et de façon éclairée.</li></ol>
+ <a href="#c3" class="corr" role="button" aria-expanded="false" aria-controls="c3">Correction proposée</a>
+ <div class="answer" id="c3" hidden><h3>Éléments de correction</h3><ol><li>Non. Une personne inconsciente ne peut ni exprimer ni donner son accord.</li><li>On pose la « tasse » : on arrête tout, on veille à sa sécurité (position latérale de sécurité si elle respire) et on appelle les secours (15 ou 112).</li><li>Sommeil, forte alcoolisation, prise de drogues ; la menace, la contrainte, la violence ou la surprise excluent aussi tout consentement.</li></ol></div>
+</article>
+<!-- EXTRAIT 4 : pour changer le découpage, modifier data-start et data-end (en secondes) -->
+<article class="card" id="e4">
+ <header><span class="num">4</span><div><h2>Un oui ne vaut pas pour toujours</h2><p>Un accord passé vaut-il pour aujourd’hui ?</p></div></header>
+ <div class="video" data-start="125" data-end="171">
+  <button type="button" aria-label="Lire l’extrait 4"><img src="images/extrait4.svg" alt=""><span class="play">▶</span><span class="time"></span></button>
+ </div>
+ <p class="ext"><a class="yt" target="_blank" rel="noopener">Ouvrir sur YouTube ↗</a></p>
+ <h3>Questions</h3><ol><li>Quelqu’un a accepté un thé la semaine dernière. En veut-il forcément aujourd’hui ?</li><li>Résumez en une phrase le message principal de la vidéo.</li><li>Depuis la loi du 6 novembre 2025, comment le Code pénal qualifie-t-il le consentement ?</li><li>À qui un élève peut-il s’adresser s’il est concerné ou inquiet pour un proche ?</li></ol>
+ <a href="#c4" class="corr" role="button" aria-expanded="false" aria-controls="c4">Correction proposée</a>
+ <div class="answer" id="c4" hidden><h3>Éléments de correction</h3><ol><li>Non. Chaque situation demande un nouvel accord, y compris au sein d’un couple.</li><li>Qu’il s’agisse de thé ou de sexualité, le consentement est indispensable : sans accord, on ne fait rien.</li><li>Il doit être libre et éclairé, spécifique, préalable et révocable (article 222-22). Il n’y a pas de consentement si l’acte est commis avec violence, contrainte, menace ou surprise.</li><li>À un adulte de confiance, à l’infirmière ou à l’assistante sociale du lycée ; au 119 (enfance en danger), au 3018 (violences numériques) ; au 17 ou 112 en cas d’urgence.</li></ol></div>
+</article>
+</div>
+<div class="help"><b>Besoin d’aide ou d’en parler ?</b><br>119 Enfance en danger · 3018 Violences numériques · 17 ou 112 Urgence<br>L’infirmière et l’assistante sociale du lycée peuvent aussi vous écouter.</div>
+</main>
+<footer>Vidéo : « Tea Consent » (version française), Emmeline May et Blue Seat Studios, diffusée sur YouTube par la chaîne SwannInsky.</footer>
+<script>
+const ID='Wzkb5N_h0kY';
+const mmss=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+document.querySelectorAll('.video').forEach(v=>{
+ const s=+v.dataset.start,f=+v.dataset.end,url='https://www.youtube.com/watch?v='+ID+'&t='+s+'s';
+ v.querySelector('.time').textContent=mmss(s)+' – '+mmss(f);
+ v.closest('.card').querySelector('.yt').href=url;
+ v.querySelector('button').onclick=()=>{
+  // YouTube refuse la lecture intégrée depuis un fichier local (erreur 153)
+  if(location.protocol==='file:'){window.open(url,'_blank','noopener');return}
+  document.querySelectorAll('.video iframe').forEach(o=>{const p=o.parentNode;p.replaceChildren(p.saved)});
+  v.saved=v.querySelector('button');
+  const i=document.createElement('iframe');
+  i.title='Extrait vidéo';i.referrerPolicy='strict-origin-when-cross-origin';
+  i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;
+  i.src='https://www.youtube-nocookie.com/embed/'+ID+'?start='+s+'&end='+f+'&autoplay=1&rel=0';
+  v.replaceChildren(i);
+ };
+});
+document.querySelectorAll('.corr').forEach(l=>l.onclick=ev=>{
+ ev.preventDefault();const b=document.getElementById(l.getAttribute('aria-controls'));
+ b.hidden=!b.hidden;l.setAttribute('aria-expanded',!b.hidden);
+ l.textContent=b.hidden?'Correction proposée':'Masquer la correction';
+});
+</script></body></html>

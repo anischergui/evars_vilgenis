@@ -1,0 +1,9 @@
+﻿SITE EVARS - LYCEE PARC DE VILGENIS
+
+1. Dézipper tout le dossier.
+2. Pour lire les vidéos dans la page : mettre le dossier en ligne (hébergement web),
+   ou, sous Windows avec Python installé, double-cliquer sur demarrer_windows.bat.
+3. En ouvrant simplement index.html, un clic sur un extrait ouvre YouTube au bon moment.
+
+Découpage des extraits : modifier data-start et data-end (secondes) dans index.html.
+Une connexion Internet est nécessaire pour les vidéos.
